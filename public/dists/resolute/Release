@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: resolute
 Components: main
-Date: Mon, 28 Dec 2026 09:47:54 +0000
+Date: Mon, 28 Dec 2026 14:55:54 +0000
 Description: kpiq APT repository (resolute)
 Label: kpiq-apt
 Origin: kpiq-apt
 Suite: resolute
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
- 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-amd64/Packages.gz
+ 8df71ab93f0ee7857f66183a82a072d9             1210 main/binary-amd64/Packages
+ ba4bb4e5291acbef965d09b5288bf3ee              781 main/binary-amd64/Packages.gz
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
- a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-amd64/Packages.gz
+ a5fbb9559c25a9b9968ccc63c9e9782c6fa686ef             1210 main/binary-amd64/Packages
+ c1261b9c643416db39c69a335d69552601c5b7fb              781 main/binary-amd64/Packages.gz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
- f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-amd64/Packages.gz
+ 20364c69eeb72fbfeae806bcc96df2a112f7fd577af5de9098d208a11bebb26b             1210 main/binary-amd64/Packages
+ 20226f092c1b82f529ca9bf3daa64fa9fa52cde242aedc3843ebefd5d77eea9d              781 main/binary-amd64/Packages.gz
 SHA512:
- cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
- 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-amd64/Packages.gz
+ 2b6939cb399af40861dc6c3865046f98b1f3735c473baec65d9ab89f37ec7537aef5e6e6ace86b9f9bc018e36bbaffc35b375fafb6b156691289ca62c531f477             1210 main/binary-amd64/Packages
+ a987db67193af17cfd4abc56e52b1e22be81aacf440b57d66e9b5936b7595c7de95b85031fb68b30d75a817f849e5faa33988b52f6b6c1c6eef93baa4322e6bd              781 main/binary-amd64/Packages.gz

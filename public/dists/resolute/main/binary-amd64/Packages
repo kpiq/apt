@@ -1,0 +1,24 @@
+Package: jjgenperms
+Architecture: amd64
+Version: 1.1.0
+Priority: optional
+Section: admin
+Maintainer: kpiq <kpiq@users.noreply.github.com>
+Depends: python3 (>= 3.7), coreutils
+Recommends: attr, acl, libcap2-bin
+Filename: pool/main/j/jjgenperms/jjgenperms_1.1.0_amd64.deb
+Size: 66688
+MD5sum: 46a4cdbf8800f1275c8967db599e6da9
+SHA1: 449dcaa4392c915e6919b2042f7a5cc883700281
+SHA256: d3aab8bfda6e1ef489ff45673f7a5548ee88c13e805ca4638b207d4c72522922
+SHA512: dd84c7c3eb1913853f4a6a17cacbfda70427774edfb00802def2ebfeb53cbbf85021d60f54ec597ce6ca87d5f614adb146a958a850102ccfea50fc75d026c2ed
+Description: file permission/ownership restore script generator (comprehensive metadata)
+ jjgenperms captures metadata from paths and generates a bash restore script
+ (default), or runs capture-only / generate-only / verify. Supports absolute
+ and relative capture, path rewrites, preflight target checks (with force,
+ skip-missing, preflight-only and interactive override), prune-missing, and
+ manifest-vs-live verification with human, diff, or JSON output. Restores
+ modes, numeric ownership, symlink ownership, timestamps, xattrs, POSIX ACLs,
+ file capabilities, and SELinux contexts, with runtime tool/filesystem
+ discovery.
+
