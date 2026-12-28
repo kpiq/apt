@@ -6,7 +6,7 @@ APT indexes are generated locally and signed with an owner-held GPG key.
 
 - **Repository:** <https://github.com/kpiq/apt>
 - **APT base URL:** <https://kpiq.github.io/apt/>
-- **Public key:** `public/keyrings/kpiq-apt.gpg` (ASCII-armored public key only)
+- **Public key:** `public/keyrings/kpiq-apt.gpg` (binary OpenPGP public key only)
 
 ## Layout
 
@@ -89,10 +89,12 @@ gpg --quick-generate-key \
 gpg --list-keys --with-colons "kpiq APT repository signing key" \
   | awk -F: '/^fpr:/ {print $10; exit}'
 
-# 3. Export ONLY the public key into the repository
-gpg --armor --export <FINGERPRINT> > public/keyrings/kpiq-apt.gpg
+# 3. Export ONLY the public key into the repository (binary, NOT --armor:
+#    APT signed-by= rejects ASCII-armored .gpg keyrings as unsupported filetype)
+gpg --export <FINGERPRINT> > public/keyrings/kpiq-apt.gpg
 
-# 4. Confirm no private material is staged
+# 4. Confirm non-empty binary key and no private material staged
+test -s public/keyrings/kpiq-apt.gpg || echo "ERROR: empty export"
 git status --short
 ```
 

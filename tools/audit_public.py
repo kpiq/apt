@@ -147,11 +147,17 @@ def scan_repo(pat_private, problems):
             if not data.strip():
                 problems.append(f"{rel}: public keyring file is empty")
             else:
-                text = data.decode("ascii", errors="replace")
-                if "-----BEGIN PGP PUBLIC KEY BLOCK-----" not in text:
-                    problems.append(f"{rel}: not an ASCII-armored PGP public key block")
-                if "PRIVATE KEY" in text:
+                if b"PRIVATE KEY" in data:
                     problems.append(f"{rel}: private key material detected")
+                if data.startswith(b"-----BEGIN PGP"):
+                    problems.append(
+                        f"{rel}: ASCII-armored key; export binary OpenPGP "
+                        "(gpg --export, no --armor)"
+                    )
+                elif data[0] not in (0x98, 0x99, 0xC6):
+                    problems.append(
+                        f"{rel}: not a binary OpenPGP public key packet"
+                    )
             count += 1
             continue
         if p.suffix in SKIP_SUFFIXES:
