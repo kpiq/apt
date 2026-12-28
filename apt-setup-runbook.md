@@ -96,16 +96,21 @@ gpg --armor --export <FINGERPRINT> > public/keyrings/kpiq-apt.gpg
 git status --short
 ```
 
-`tools/build-repo.sh` signs with the key named by `APT_SIGNING_KEY`:
+`tools/build-repo.sh` signs with the key named by `APT_SIGNING_KEY`. For a
+passphrase-protected key, run it in a terminal with `GPG_TTY` exported so
+pinentry can prompt:
 
 ```bash
+export GPG_TTY="$(tty)"
 APT_SIGNING_KEY=<FINGERPRINT> tools/build-repo.sh
 ```
 
 For each codename it regenerates `Packages` and `Packages.gz`, writes
 `Release`, then creates `InRelease` (clearsign) and `Release.gpg` (detached
-armored signature). `--no-sign` exists only for local testing; never publish
-unsigned indexes.
+armored signature). The new `dists/` tree is built in a temporary directory
+and replaces `public/dists/` only after every codename signs successfully, so
+a failed signing run leaves no partial unsigned indexes behind. `--no-sign`
+exists only for local testing; never publish unsigned indexes.
 
 ## Publishing workflow
 
