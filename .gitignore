@@ -1,0 +1,16 @@
+# Build / staging scratch (never commit)
+dist/
+tmp/
+__pycache__/
+*.tmp
+*.log
+
+# Signing material — never commit private keys, passphrases, or key backups
+*.key
+*.priv
+*.secret
+*.passphrase
+gpg-private*
+
+# Local-only audit patterns (private host/user/internal identifiers)
+tools/private-patterns.local
