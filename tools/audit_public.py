@@ -142,6 +142,18 @@ def scan_repo(pat_private, problems):
             scan_deb(p, pat_private, problems)
             count += 1
             continue
+        if rel.as_posix() == "public/keyrings/kpiq-apt.gpg":
+            data = p.read_bytes()
+            if not data.strip():
+                problems.append(f"{rel}: public keyring file is empty")
+            else:
+                text = data.decode("ascii", errors="replace")
+                if "-----BEGIN PGP PUBLIC KEY BLOCK-----" not in text:
+                    problems.append(f"{rel}: not an ASCII-armored PGP public key block")
+                if "PRIVATE KEY" in text:
+                    problems.append(f"{rel}: private key material detected")
+            count += 1
+            continue
         if p.suffix in SKIP_SUFFIXES:
             continue
         scan_bytes(str(rel), p.read_bytes(), pat_private, problems)
