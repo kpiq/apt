@@ -22,3 +22,22 @@ Description: file permission/ownership restore script generator (comprehensive m
  file capabilities, and SELinux contexts, with runtime tool/filesystem
  discovery.
 
+Package: jjvlansrc
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: net
+Maintainer: kpiq <kpiq@users.noreply.github.com>
+Depends: libpcap0.8t64 | libpcap0.8
+Filename: pool/main/j/jjvlansrc/jjvlansrc_1.0.0_amd64.deb
+Size: 44412
+MD5sum: 6975925fc11744a0a89e037d5d4133b9
+SHA1: 8bfd5b53ec1330eb6f64d811824bf8eb9a9b77c8
+SHA256: 4b3ce8f2e59d8530783c75de2d139039a4bf108780f64e03f2df60b8f42ac147
+SHA512: 57122afe8f25c79115cc21201cd64c04e0669e5b33d943ca8af5add64d269d71ab7f591d00792b0b5c14744dedcc4a953eac5f54c7643bf77c080381aa66feba
+Description: 802.1Q VLAN probe utility
+ jjvlansrc sends one broadcast 802.1Q probe frame per configured VLAN on an
+ Ethernet interface and listens for tagged responses, reporting which VLANs
+ answer and from which source MAC addresses. Configuration is a JSON file
+ specifying the interface, VLAN IDs, and per-VLAN listen timeout.
+

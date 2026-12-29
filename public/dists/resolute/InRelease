@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: resolute
 Components: main
-Date: Mon, 28 Dec 2026 14:55:54 +0000
+Date: Tue, 29 Dec 2026 14:03:47 +0000
 Description: kpiq APT repository (resolute)
 Label: kpiq-apt
 Origin: kpiq-apt
 Suite: resolute
 MD5Sum:
- 8df71ab93f0ee7857f66183a82a072d9             1210 main/binary-amd64/Packages
- ba4bb4e5291acbef965d09b5288bf3ee              781 main/binary-amd64/Packages.gz
+ f74724954b2d368759c3f6c7d0b23018             2081 main/binary-amd64/Packages
+ 38686ca2a71c7f295966eba2d1a0480a             1195 main/binary-amd64/Packages.gz
 SHA1:
- a5fbb9559c25a9b9968ccc63c9e9782c6fa686ef             1210 main/binary-amd64/Packages
- c1261b9c643416db39c69a335d69552601c5b7fb              781 main/binary-amd64/Packages.gz
+ 64c26be5fcb409fc6074dad0a19b0bcff561f650             2081 main/binary-amd64/Packages
+ 4c31ece6c04568f89561e648302fdb6140f1c40e             1195 main/binary-amd64/Packages.gz
 SHA256:
- 20364c69eeb72fbfeae806bcc96df2a112f7fd577af5de9098d208a11bebb26b             1210 main/binary-amd64/Packages
- 20226f092c1b82f529ca9bf3daa64fa9fa52cde242aedc3843ebefd5d77eea9d              781 main/binary-amd64/Packages.gz
+ 2a6ad83e9a27580638dc01eafaae738e912c52e02412a4f8b17d435fadcdf3ab             2081 main/binary-amd64/Packages
+ 8a60c2bf3266c540de63cbb096b6c3203c65c74647a5bcfe900b4ea0ea64703d             1195 main/binary-amd64/Packages.gz
 SHA512:
- 2b6939cb399af40861dc6c3865046f98b1f3735c473baec65d9ab89f37ec7537aef5e6e6ace86b9f9bc018e36bbaffc35b375fafb6b156691289ca62c531f477             1210 main/binary-amd64/Packages
- a987db67193af17cfd4abc56e52b1e22be81aacf440b57d66e9b5936b7595c7de95b85031fb68b30d75a817f849e5faa33988b52f6b6c1c6eef93baa4322e6bd              781 main/binary-amd64/Packages.gz
+ 72c8998fa53f7ec5eebd3a6567cfa836744286f7b990e96777e4c4221e8919bb89fa1c4d77874fd9fc5c2669ac90dde1e04c892ad633e6df8e5be371a5352e29             2081 main/binary-amd64/Packages
+ d67065fd4e5e855d4345a6fff1ed53bb682ba8764238e1aea908a27575ba1933d388aa7fb99fffa4fd4d49797bdcbf778d80bcb4b0c3b31d735910b7f479fdb3             1195 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSqSERuddHJ6K/PukLRmdSlsrE37wUCazJ4egAKCRDRmdSlsrE3
-77JKAQCLStHCfxYVGB+2pbOZhSg/k3isj6y+FIe/a72MmsecEwEA2meZDvwu1j9d
-Gwkb7VdPyhNbkw+cvDzskszwi983BgM=
-=NO1w
+iHUEARYKAB0WIQSqSERuddHJ6K/PukLRmdSlsrE37wUCazO9wwAKCRDRmdSlsrE3
+7+PdAQCKzlF19xkgcS1XZOu6n9Hh/1vsbSvfk0EgUOihkgakiAD6Agg8NW46nYN4
+u2yQczwsRXwtqyJBP/a16RApoleJ+ww=
+=tE+D
 -----END PGP SIGNATURE-----
