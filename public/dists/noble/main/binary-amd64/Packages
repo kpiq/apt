@@ -41,3 +41,28 @@ Description: 802.1Q VLAN probe utility
  answer and from which source MAC addresses. Configuration is a JSON file
  specifying the interface, VLAN IDs, and per-VLAN listen timeout.
 
+Package: usys-ddns
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: net
+Maintainer: uSys <maintainer@example.com>
+Depends: ddclient, curl, dnsutils, python3, iproute2, iputils-ping
+Filename: pool/main/u/usys-ddns/usys-ddns_1.3.0_all.deb
+Size: 7862
+MD5sum: 9a61823975ea44826c7a529bc513b570
+SHA1: 42153c284b383a102637c59beb465f9cfbc84765
+SHA256: aae49afccbff61118597fbe1139d816682881550b9d5ebb7c50af7795bfcfd52
+SHA512: 99f71b99d56edff6357a27165775d5613d4f628df64d24ce56bce3819c194db84f5df66608bc1aac79510d4b4a9e144c0bdb4ccebadd337b0af397d92041246e
+Description: DDNS update client with home-network suppression
+ Checks every 10 minutes whether a dynamic DNS update is needed.
+ Suppresses updates when the machine is on the home network (detected
+ via gateway ping and public IP subnet check).  Runs ddclient as a
+ oneshot when an update is required and verifies the result.
+ Alerts via wall(1), syslog, and optionally ntfy (NTFY_TOPIC in
+ /etc/uSys-ddns/config) when retries are exhausted.  Custom units are
+ installed under /usr/local/lib/systemd/system; host-specific drop-ins
+ stay in /etc.
+ Replaces a cron + daemon ddclient setup with a clean systemd timer
+ driving a single oneshot service.
+
